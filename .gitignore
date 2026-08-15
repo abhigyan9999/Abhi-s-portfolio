@@ -1,0 +1,7 @@
+# Local Python environment
+.venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
